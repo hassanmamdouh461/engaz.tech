@@ -3,7 +3,7 @@ import { PAGES, absoluteUrl } from "@/lib/routes";
 import { HREFLANG } from "@/lib/seo";
 import type { Locale } from "@/lib/types";
 
-const LOCALES: Locale[] = ["en", "ar"];
+const LOCALES: Locale[] = ["ar", "en"];
 
 /** Every URL lists all its language versions, which is what Google expects. */
 export const GET: APIRoute = () => {
@@ -18,7 +18,7 @@ export const GET: APIRoute = () => {
     <loc>${absoluteUrl(locale, page)}</loc>
     <lastmod>${lastmod}</lastmod>
 ${alternates}
-    <xhtml:link rel="alternate" hreflang="x-default" href="${absoluteUrl("en", page)}"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="${absoluteUrl("ar", page)}"/>
   </url>`;
     }),
   );

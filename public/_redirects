@@ -1,0 +1,5 @@
+# Arabic moved from /ar/ to the root when it became the default language; keep
+# old links and search results working.
+/ar / 301
+/ar/ / 301
+/ar/* /:splat 301

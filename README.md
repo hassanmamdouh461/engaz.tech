@@ -37,7 +37,7 @@ npm test               # vitest
 
 ```text
 src/pages/                       one file per URL: /, /pos/, /ai-agents/, /websites/, /mobile-apps/,
-                                 /contact/ and the same under /ar/,
+                                 /contact/ and the same under /en/,
                                  plus 404, robots.txt and sitemap.xml
 src/components/pages/            HomePage, PosPage, ServicePage, ContactPage — each takes a locale
 src/components/                  Header, Footer, MobileCta, ThemeToggle, SectionHeader,
@@ -55,7 +55,7 @@ src/lib/icons.ts                 content icon names → Lucide components
 
 ## Localization and direction
 
-Each locale is a real route: English at `/` and Arabic at `/ar/`, with matching
+Each locale is a real route: Arabic (the default) at `/` and English at `/en/`, with matching
 `lang`/`dir` on `<html>`, per-page canonical and hreflang links (plus `x-default`), and
 a sitemap that lists every language version of every page.
 

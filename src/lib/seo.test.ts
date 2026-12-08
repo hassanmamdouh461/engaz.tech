@@ -3,8 +3,8 @@ import { HREFLANG, SITE_URL, canonicalFor, structuredData } from "./seo";
 
 describe("canonicalFor", () => {
   it("points each locale at its own route, with the trailing slash the export serves", () => {
-    expect(canonicalFor("en")).toBe(`${SITE_URL}/`);
-    expect(canonicalFor("ar")).toBe(`${SITE_URL}/ar/`);
+    expect(canonicalFor("ar")).toBe(`${SITE_URL}/`);
+    expect(canonicalFor("en")).toBe(`${SITE_URL}/en/`);
   });
 });
 

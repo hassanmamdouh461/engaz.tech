@@ -4,8 +4,8 @@ import type { Locale } from "./types";
 export const SITE_URL = "https://engaz.tech";
 
 export const LOCALE_PATH: Record<Locale, string> = {
-  en: "/",
-  ar: "/ar/",
+  ar: "/",
+  en: "/en/",
 };
 
 /** BCP-47 tags for hreflang. Arabic is targeted at Egypt, where the business operates. */

@@ -13,9 +13,9 @@ export default defineConfig({
   // spaces, so keep the HTML-style collapsing.
   compressHTML: true,
   i18n: {
-    locales: ["en", "ar"],
-    defaultLocale: "en",
-    // English keeps the unprefixed URLs the site already ranks on; Arabic is /ar/.
+    locales: ["ar", "en"],
+    defaultLocale: "ar",
+    // Arabic is the main language and owns the unprefixed URLs; English is /en/.
     routing: { prefixDefaultLocale: false },
   },
   vite: {
