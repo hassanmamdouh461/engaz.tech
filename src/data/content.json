@@ -1298,6 +1298,18 @@
       "mobileApps": {
         "en": "Mobile Apps",
         "ar": "تطبيقات الجوال"
+      },
+      "articles": {
+        "en": "Guides",
+        "ar": "مقالات"
+      },
+      "restaurants": {
+        "en": "For restaurants",
+        "ar": "للمطاعم"
+      },
+      "cafes": {
+        "en": "For cafés",
+        "ar": "للكافيهات"
       }
     },
     "menu": {
@@ -1375,6 +1387,18 @@
     "featuresHeading": {
       "en": "What it does",
       "ar": "ماذا يقدّم"
+    },
+    "readArticle": {
+      "en": "Read the guide",
+      "ar": "اقرأ المقال"
+    },
+    "minutesRead": {
+      "en": "{n} min read",
+      "ar": "قراءة {n} دقائق"
+    },
+    "allArticles": {
+      "en": "All guides",
+      "ar": "كل المقالات"
     }
   },
   "posPage": {
@@ -1383,8 +1407,8 @@
       "ar": "نظام كاشير وإدارة للمطاعم والكافيهات"
     },
     "metaDescription": {
-      "en": "A point of sale and management system for restaurants and cafés: orders, tables, kitchen display, stock, shift reports, and an owner dashboard — and it keeps working offline.",
-      "ar": "نظام نقطة بيع وإدارة للمطاعم والكافيهات: الطلبات والطاولات وشاشة المطبخ والمخزون وتقارير الورديات ولوحة للمالك، ويستمر في العمل دون إنترنت."
+      "en": "Restaurant & café POS: orders, tables, kitchen display, stock, shift reports and an owner dashboard in one system — and it keeps working offline.",
+      "ar": "نظام كاشير للمطاعم والكافيهات: الطلبات والطاولات وشاشة المطبخ والمخزون وتقارير الورديات ولوحة المالك في نظام واحد، ويعمل دون إنترنت."
     },
     "eyebrow": {
       "en": "Restaurants & Cafés",
@@ -1556,6 +1580,55 @@
     "whatsappMessage": {
       "en": "Hi Engaz, I'd like a quote for the POS system.",
       "ar": "مرحبًا إنجاز، أريد عرضًا لنظام الكاشير."
+    },
+    "venuesEyebrow": {
+      "en": "Built for",
+      "ar": "مصمَّم لـ"
+    },
+    "venuesHeading": {
+      "en": "Set up for the way your venue works",
+      "ar": "يُجهَّز حسب طريقة عمل مكانك"
+    },
+    "venues": [
+      {
+        "id": "restaurants",
+        "title": {
+          "en": "Restaurants",
+          "ar": "المطاعم"
+        },
+        "body": {
+          "en": "Tables, split bills and a kitchen screen that sees every order the moment it is placed.",
+          "ar": "طاولات وتقسيم فواتير وشاشة مطبخ ترى كل طلب لحظة تسجيله."
+        },
+        "page": "pos/restaurants"
+      },
+      {
+        "id": "cafes",
+        "title": {
+          "en": "Cafés",
+          "ar": "الكافيهات"
+        },
+        "body": {
+          "en": "Fast counter orders for the rush, plus loyalty points and offers that bring regulars back.",
+          "ar": "طلبات سريعة على الكاشير في الذروة، ونقاط وعروض تعيد العملاء الدائمين."
+        },
+        "page": "pos/cafes"
+      },
+      {
+        "id": "delivery",
+        "title": {
+          "en": "Delivery & online orders",
+          "ar": "التوصيل والطلب أونلاين"
+        },
+        "body": {
+          "en": "Branded ordering pages with no commission, and links to the delivery apps you already use.",
+          "ar": "صفحات طلب باسم علامتك بلا عمولة، وتكامل مع تطبيقات التوصيل التي تستخدمها."
+        }
+      }
+    ],
+    "guidesHeading": {
+      "en": "Guides before you choose a POS",
+      "ar": "مقالات تساعدك قبل اختيار نظام كاشير"
     }
   },
   "contactPage": {
@@ -1575,8 +1648,8 @@
         "ar": "وكلاء الذكاء الاصطناعي والأتمتة"
       },
       "metaDescription": {
-        "en": "AI agents that answer customers, take orders, qualify leads, and handle repetitive work across chat channels — in Arabic and English, with a handoff to your team.",
-        "ar": "وكلاء ذكاء اصطناعي يردّون على العملاء ويستلمون الطلبات ويؤهّلون العملاء المحتملين وينجزون العمل المتكرر على قنوات المحادثة، بالعربية والإنجليزية، مع تحويل إلى فريقك عند الحاجة."
+        "en": "AI agents that answer customers, take orders and qualify leads on WhatsApp and chat, in Arabic and English, handing off to your team when needed.",
+        "ar": "وكلاء ذكاء اصطناعي يردّون على العملاء ويستلمون الطلبات على واتساب وقنوات المحادثة، بالعربية والإنجليزية، مع تحويل إلى فريقك عند الحاجة."
       },
       "heading": {
         "en": "AI agents that answer, take orders, and hand off when it matters",
@@ -1656,7 +1729,53 @@
       "whatsappMessage": {
         "en": "Hi Engaz, I'd like to discuss an AI agent for my business.",
         "ar": "مرحبًا إنجاز، أريد مناقشة وكيل ذكاء اصطناعي لعملي."
-      }
+      },
+      "faq": [
+        {
+          "id": "channels",
+          "title": {
+            "en": "Which channels does the agent work on?",
+            "ar": "على أي قنوات يعمل الوكيل؟"
+          },
+          "body": {
+            "en": "On chat channels such as WhatsApp, Instagram and Messenger.",
+            "ar": "على قنوات المحادثة مثل واتساب وإنستجرام وماسنجر."
+          }
+        },
+        {
+          "id": "arabic",
+          "title": {
+            "en": "Does the agent reply in Arabic?",
+            "ar": "هل يرد الوكيل بالعربية؟"
+          },
+          "body": {
+            "en": "Yes. It understands and replies in Arabic and English.",
+            "ar": "نعم. يفهم ويرد بالعربية والإنجليزية."
+          }
+        },
+        {
+          "id": "orders",
+          "title": {
+            "en": "Can it take orders?",
+            "ar": "هل يستطيع استلام الطلبات؟"
+          },
+          "body": {
+            "en": "Yes. It takes the order in the conversation and passes it to your team.",
+            "ar": "نعم. يستلم الطلب داخل المحادثة ويمرّره إلى فريقك."
+          }
+        },
+        {
+          "id": "handoff",
+          "title": {
+            "en": "What if it doesn't know the answer?",
+            "ar": "ماذا لو لم يعرف الإجابة؟"
+          },
+          "body": {
+            "en": "It hands the conversation to a person on your team whenever it needs one.",
+            "ar": "يحوّل المحادثة إلى شخص من فريقك متى احتاجت ذلك."
+          }
+        }
+      ]
     },
     "websites": {
       "metaTitle": {
@@ -1664,8 +1783,8 @@
         "ar": "المواقع وتطبيقات الويب"
       },
       "metaDescription": {
-        "en": "Bilingual showcase websites, booking pages, online stores, and full web applications — built to load fast and look right in Arabic and English.",
-        "ar": "مواقع تعريفية ثنائية اللغة وصفحات حجز ومتاجر إلكترونية وتطبيقات ويب كاملة، مبنية لتُحمَّل سريعًا وتظهر بشكل صحيح بالعربية والإنجليزية."
+        "en": "Bilingual websites, booking pages, online stores and web apps, built to load fast and read right in Arabic and English.",
+        "ar": "مواقع تعريفية ثنائية اللغة وصفحات حجز ومتاجر إلكترونية وتطبيقات ويب، سريعة التحميل وصحيحة بالعربية والإنجليزية."
       },
       "heading": {
         "en": "Websites and web apps that load fast in both languages",
@@ -1684,7 +1803,53 @@
       "whatsappMessage": {
         "en": "Hi Engaz, I'd like to discuss a website.",
         "ar": "مرحبًا إنجاز، أريد مناقشة موقع إلكتروني."
-      }
+      },
+      "faq": [
+        {
+          "id": "languages",
+          "title": {
+            "en": "Will the site be in Arabic and English?",
+            "ar": "هل يكون الموقع بالعربية والإنجليزية؟"
+          },
+          "body": {
+            "en": "Yes. We build it in both languages, with proper right-to-left Arabic.",
+            "ar": "نعم. نبني الموقع باللغتين مع اتجاه عربي صحيح من اليمين لليسار."
+          }
+        },
+        {
+          "id": "types",
+          "title": {
+            "en": "What do you build besides showcase sites?",
+            "ar": "ماذا تبنون غير المواقع التعريفية؟"
+          },
+          "body": {
+            "en": "Booking pages, online stores and full web applications.",
+            "ar": "صفحات حجز ومتاجر إلكترونية وتطبيقات ويب كاملة."
+          }
+        },
+        {
+          "id": "hosting",
+          "title": {
+            "en": "Who hosts and maintains the site?",
+            "ar": "من يستضيف الموقع ويصونه؟"
+          },
+          "body": {
+            "en": "We can deploy, monitor, back up and update it after launch, so nothing breaks silently.",
+            "ar": "يمكننا نشره ومراقبته ونسخه احتياطيًا وتحديثه بعد الإطلاق، فلا يتعطل شيء بصمت."
+          }
+        },
+        {
+          "id": "ownership",
+          "title": {
+            "en": "Do I own the code?",
+            "ar": "هل الكود ملكي؟"
+          },
+          "body": {
+            "en": "Yes. The code you pay for is yours, handed over at the end of the project.",
+            "ar": "نعم. الكود الذي تدفع مقابله ملكك، ونسلّمه لك في نهاية المشروع."
+          }
+        }
+      ]
     },
     "mobileApps": {
       "metaTitle": {
@@ -1692,8 +1857,8 @@
         "ar": "تطوير تطبيقات الجوال"
       },
       "metaDescription": {
-        "en": "Customer and staff apps for Android and iOS that share one backend with your web dashboard — ordering, loyalty, and the tools your team uses every day.",
-        "ar": "تطبيقات للعملاء وللعاملين على أندرويد وآيفون تتشارك خادمًا واحدًا مع لوحة التحكم، للطلب والولاء والأدوات التي يستخدمها فريقك يوميًا."
+        "en": "Android and iPhone apps for your customers and staff — ordering, loyalty and daily tools — sharing one backend with your dashboard.",
+        "ar": "تطبيقات أندرويد وآيفون لعملائك وفريقك، للطلب والولاء وأدوات العمل اليومية، تتشارك خادمًا واحدًا مع لوحة التحكم."
       },
       "heading": {
         "en": "Mobile apps for your customers and your team",
@@ -1713,7 +1878,53 @@
       "whatsappMessage": {
         "en": "Hi Engaz, I'd like to discuss a mobile app.",
         "ar": "مرحبًا إنجاز، أريد مناقشة تطبيق جوال."
-      }
+      },
+      "faq": [
+        {
+          "id": "platforms",
+          "title": {
+            "en": "Do you build for Android and iPhone?",
+            "ar": "هل تبنون لأندرويد وآيفون؟"
+          },
+          "body": {
+            "en": "Yes. We build apps for both Android and iOS.",
+            "ar": "نعم. نبني التطبيقات لأندرويد وآيفون."
+          }
+        },
+        {
+          "id": "backend",
+          "title": {
+            "en": "Does the app connect to my dashboard?",
+            "ar": "هل يرتبط التطبيق بلوحة التحكم؟"
+          },
+          "body": {
+            "en": "Yes. The apps share one backend with your web dashboard.",
+            "ar": "نعم. التطبيقات تتشارك خادمًا واحدًا مع لوحة التحكم على الويب."
+          }
+        },
+        {
+          "id": "kinds",
+          "title": {
+            "en": "What kinds of apps do you build?",
+            "ar": "ما أنواع التطبيقات التي تبنونها؟"
+          },
+          "body": {
+            "en": "Customer apps for ordering and loyalty, and staff apps for the tools your team uses every day.",
+            "ar": "تطبيقات للعملاء للطلب والولاء، وتطبيقات لفريقك لأدوات العمل اليومية."
+          }
+        },
+        {
+          "id": "support",
+          "title": {
+            "en": "What happens after launch?",
+            "ar": "ماذا يحدث بعد الإطلاق؟"
+          },
+          "body": {
+            "en": "We stay on. Fixes, changes and new features keep coming after go-live, and we can host, monitor and back up the system for you.",
+            "ar": "نبقى معك. الإصلاحات والتعديلات والإضافات مستمرة بعد التشغيل، ويمكننا استضافة النظام ومراقبته ونسخه احتياطيًا."
+          }
+        }
+      ]
     }
   },
   "faq": {
@@ -1826,7 +2037,333 @@
           "en": "We do. We train your team at launch and stay on for fixes, changes and new features.",
           "ar": "نحن. ندرّب فريقك عند الإطلاق ونبقى معك للإصلاحات والتعديلات والإضافات."
         }
+      },
+      {
+        "id": "arabic",
+        "title": {
+          "en": "Does the system work in Arabic?",
+          "ar": "هل يعمل النظام بالعربية؟"
+        },
+        "body": {
+          "en": "Yes. It runs in Arabic and English, with proper right-to-left Arabic.",
+          "ar": "نعم. يعمل بالعربية والإنجليزية مع اتجاه عربي صحيح من اليمين لليسار."
+        }
+      },
+      {
+        "id": "quote",
+        "title": {
+          "en": "How do I get a price?",
+          "ar": "كيف أحصل على سعر؟"
+        },
+        "body": {
+          "en": "Tell us your type of venue and what you need on WhatsApp or through the form, and we come back with a clear quote within one business day.",
+          "ar": "أخبرنا بنوع مكانك وما تحتاجه على واتساب أو عبر النموذج، ونعود إليك بعرض واضح خلال يوم عمل واحد."
+        }
       }
     ]
+  },
+  "posVenues": {
+    "restaurants": {
+      "metaTitle": {
+        "en": "Restaurant POS System",
+        "ar": "نظام كاشير للمطاعم"
+      },
+      "metaDescription": {
+        "en": "A restaurant POS that links the floor and the kitchen: table orders, kitchen display, split bills, stock and shift reports — and it works offline.",
+        "ar": "نظام كاشير للمطاعم يربط الصالة بالمطبخ: طلبات الطاولات وشاشة المطبخ وتقسيم الفواتير والمخزون وتقارير الورديات، ويعمل دون إنترنت."
+      },
+      "heading": {
+        "en": "A restaurant POS that gets every order from the table to the kitchen",
+        "ar": "نظام كاشير للمطاعم يوصل كل طلب من الطاولة إلى المطبخ"
+      },
+      "intro": {
+        "en": "In a restaurant, small mistakes are expensive: an order lost between the floor and the kitchen, a bill split wrong, a dish that runs out mid-shift. The Engaz system puts the cashier, the tables, the kitchen screen and the stock in one place, so every order is entered once and reaches everyone who needs it.",
+        "ar": "في المطعم، الخطأ الصغير مكلف: طلب يضيع بين الصالة والمطبخ، أو فاتورة تُقسَّم خطأ، أو صنف ينفد في منتصف الوردية. نظام إنجاز يجمع الكاشير والطاولات وشاشة المطبخ والمخزون في مكان واحد، فيُسجَّل كل طلب مرة واحدة ويصل إلى كل من يحتاجه."
+      },
+      "pointsHeading": {
+        "en": "What changes on the floor",
+        "ar": "ما الذي يتغير في الصالة"
+      },
+      "points": [
+        {
+          "id": "tables",
+          "title": {
+            "en": "Every table in view",
+            "ar": "كل طاولة أمامك"
+          },
+          "body": {
+            "en": "Follow every table and every order from opening to payment.",
+            "ar": "تابع كل طاولة وكل طلب من الفتح حتى الدفع."
+          }
+        },
+        {
+          "id": "kitchen",
+          "title": {
+            "en": "The kitchen sees it at once",
+            "ar": "المطبخ يرى الطلب فورًا"
+          },
+          "body": {
+            "en": "Orders reach the kitchen screen the moment they are placed — no lost tickets, no shouting across the pass.",
+            "ar": "يصل الطلب إلى شاشة المطبخ لحظة تسجيله، بلا أوراق تضيع ولا نداءات بين الصالة والمطبخ."
+          }
+        },
+        {
+          "id": "bills",
+          "title": {
+            "en": "Split bills at the counter",
+            "ar": "تقسيم الفاتورة على الكاشير"
+          },
+          "body": {
+            "en": "Split the bill between guests without holding up the queue at rush hour.",
+            "ar": "قسّم الفاتورة بين الضيوف دون تعطيل الطابور في ساعات الذروة."
+          }
+        },
+        {
+          "id": "stock",
+          "title": {
+            "en": "Know what will run out",
+            "ar": "اعرف ما سينفد"
+          },
+          "body": {
+            "en": "See what is running low before the shift starts, not halfway through it.",
+            "ar": "اعرف ما يوشك على النفاد قبل بداية الوردية، لا في منتصفها."
+          }
+        },
+        {
+          "id": "channels",
+          "title": {
+            "en": "Dine-in, delivery and online together",
+            "ar": "الصالة والتوصيل والأونلاين معًا"
+          },
+          "body": {
+            "en": "Orders from tables, the counter and your own ordering page land in the same kitchen, with delivery app integrations.",
+            "ar": "طلبات الطاولات والكاشير وصفحة الطلب الخاصة بك تصل إلى المطبخ نفسه، مع تكامل مع تطبيقات التوصيل."
+          }
+        },
+        {
+          "id": "owner",
+          "title": {
+            "en": "Shift reports and the owner dashboard",
+            "ar": "تقارير الورديات ولوحة المالك"
+          },
+          "body": {
+            "en": "Close the day with a clear shift report and follow sales live, with permissions for every role.",
+            "ar": "أغلق اليوم بتقرير وردية واضح وتابع المبيعات مباشرة، مع صلاحيات لكل دور."
+          }
+        }
+      ],
+      "faq": [
+        {
+          "id": "mixed",
+          "title": {
+            "en": "Does it suit a restaurant with dine-in and delivery?",
+            "ar": "هل يناسب مطعمًا فيه صالة وتوصيل معًا؟"
+          },
+          "body": {
+            "en": "Yes. Table, counter and online orders are recorded in one system and all reach the same kitchen screen.",
+            "ar": "نعم. تُسجَّل طلبات الطاولات والكاشير والطلب أونلاين في نظام واحد وتصل كلها إلى شاشة المطبخ نفسها."
+          }
+        },
+        {
+          "id": "offline",
+          "title": {
+            "en": "Does the system work without internet?",
+            "ar": "هل يعمل النظام دون إنترنت؟"
+          },
+          "body": {
+            "en": "Yes. It keeps taking orders when the connection drops.",
+            "ar": "نعم. يستمر في استقبال الطلبات عند انقطاع الاتصال."
+          }
+        },
+        {
+          "id": "integrations",
+          "title": {
+            "en": "Can it connect to delivery apps and printers?",
+            "ar": "هل يتصل بتطبيقات التوصيل والطابعات؟"
+          },
+          "body": {
+            "en": "Yes. It connects to accounting, delivery apps, payment providers and printers.",
+            "ar": "نعم. يتصل بالمحاسبة وتطبيقات التوصيل ومزوّدي الدفع والطابعات."
+          }
+        },
+        {
+          "id": "support",
+          "title": {
+            "en": "Who supports the system after it goes live?",
+            "ar": "من يدعم النظام بعد التشغيل؟"
+          },
+          "body": {
+            "en": "We do. We train your team at launch and stay on for fixes, changes and new features.",
+            "ar": "نحن. ندرّب فريقك عند الإطلاق ونبقى معك للإصلاحات والتعديلات والإضافات."
+          }
+        }
+      ],
+      "whatsappMessage": {
+        "en": "Hi Engaz, I'd like a quote for the restaurant POS.",
+        "ar": "مرحبًا إنجاز، أريد عرضًا لنظام كاشير لمطعمي."
+      }
+    },
+    "cafes": {
+      "metaTitle": {
+        "en": "Café POS System",
+        "ar": "نظام كاشير للكافيهات"
+      },
+      "metaDescription": {
+        "en": "A café POS built for the rush: fast counter orders, loyalty points and offers, commission-free online ordering, stock and shift reports.",
+        "ar": "نظام كاشير للكافيهات مصمَّم لساعات الذروة: طلبات سريعة على الكاشير، ونقاط ولاء وعروض، وطلب أونلاين بلا عمولة، ومخزون وتقارير ورديات."
+      },
+      "heading": {
+        "en": "A café POS that keeps up with the morning queue",
+        "ar": "نظام كاشير للكافيهات يواكب طابور الصباح"
+      },
+      "intro": {
+        "en": "A café lives on speed and on the customer who comes back. The Engaz system keeps the counter fast at rush hour, turns passing customers into regulars with points and offers, and shows you what sells and what runs out every shift.",
+        "ar": "الكافيه يعيش على السرعة وعلى العميل الذي يعود. نظام إنجاز يجعل الكاشير سريعًا في ساعات الذروة، ويحوّل الزبون العابر إلى عميل دائم بالنقاط والعروض، ويريك ما يُباع وما ينفد في كل وردية."
+      },
+      "pointsHeading": {
+        "en": "What changes at the counter",
+        "ar": "ما الذي يتغير على الكاشير"
+      },
+      "points": [
+        {
+          "id": "speed",
+          "title": {
+            "en": "Fast orders at the counter",
+            "ar": "طلب سريع على الكاشير"
+          },
+          "body": {
+            "en": "A sales screen built for rush hour, so the queue keeps moving.",
+            "ar": "شاشة بيع مصمَّمة لساعات الذروة، فيتحرك الطابور دون انتظار."
+          }
+        },
+        {
+          "id": "loyalty",
+          "title": {
+            "en": "Points and offers that bring them back",
+            "ar": "نقاط وعروض تعيد العميل"
+          },
+          "body": {
+            "en": "Points, tiers and targeted offers for your regulars.",
+            "ar": "نقاط ومستويات وعروض موجّهة لعملائك الدائمين."
+          }
+        },
+        {
+          "id": "online",
+          "title": {
+            "en": "Online ordering under your name",
+            "ar": "طلب أونلاين باسمك"
+          },
+          "body": {
+            "en": "A branded ordering page that sends orders straight to the bar, with no commission and no middleman.",
+            "ar": "صفحة طلب باسم علامتك ترسل الطلب مباشرة للتحضير، بلا عمولة ولا وسيط."
+          }
+        },
+        {
+          "id": "stock",
+          "title": {
+            "en": "Beans and milk that don't run out",
+            "ar": "مخزون لا ينفد فجأة"
+          },
+          "body": {
+            "en": "See what is running low — from coffee to milk — before the shift starts.",
+            "ar": "اعرف ما يوشك على النفاد، من البن إلى الحليب، قبل بداية الوردية."
+          }
+        },
+        {
+          "id": "shifts",
+          "title": {
+            "en": "A report for every shift",
+            "ar": "تقرير لكل وردية"
+          },
+          "body": {
+            "en": "Close each shift with a clear report instead of hand counts and spreadsheets.",
+            "ar": "أغلق كل وردية بتقرير واضح بدل العدّ اليدوي وجداول البيانات."
+          }
+        },
+        {
+          "id": "offline",
+          "title": {
+            "en": "It doesn't stop with the internet",
+            "ar": "لا يتوقف مع الإنترنت"
+          },
+          "body": {
+            "en": "Keeps taking orders when the connection drops.",
+            "ar": "يستمر في استقبال الطلبات عند انقطاع الإنترنت."
+          }
+        }
+      ],
+      "faq": [
+        {
+          "id": "loyalty",
+          "title": {
+            "en": "Can I run a loyalty programme for my café?",
+            "ar": "هل يمكن عمل برنامج ولاء لعملاء الكافيه؟"
+          },
+          "body": {
+            "en": "Yes. Points, tiers and targeted offers that bring customers back.",
+            "ar": "نعم. نقاط ومستويات وعروض موجّهة تعيد العملاء إليك."
+          }
+        },
+        {
+          "id": "ordering",
+          "title": {
+            "en": "Can customers order online without commission?",
+            "ar": "هل يطلب العملاء أونلاين بلا عمولة؟"
+          },
+          "body": {
+            "en": "Yes. Branded ordering pages push orders straight into the kitchen, with no commission and no middleman.",
+            "ar": "نعم. صفحات طلب باسم علامتك ترسل الطلبات مباشرة إلى المطبخ، بلا عمولة ولا وسيط."
+          }
+        },
+        {
+          "id": "offline",
+          "title": {
+            "en": "Does the system work without internet?",
+            "ar": "هل يعمل النظام دون إنترنت؟"
+          },
+          "body": {
+            "en": "Yes. It keeps taking orders when the connection drops.",
+            "ar": "نعم. يستمر في استقبال الطلبات عند انقطاع الاتصال."
+          }
+        },
+        {
+          "id": "support",
+          "title": {
+            "en": "Who supports the system after it goes live?",
+            "ar": "من يدعم النظام بعد التشغيل؟"
+          },
+          "body": {
+            "en": "We do. We train your team at launch and stay on for fixes, changes and new features.",
+            "ar": "نحن. ندرّب فريقك عند الإطلاق ونبقى معك للإصلاحات والتعديلات والإضافات."
+          }
+        }
+      ],
+      "whatsappMessage": {
+        "en": "Hi Engaz, I'd like a quote for the café POS.",
+        "ar": "مرحبًا إنجاز، أريد عرضًا لنظام كاشير للكافيه."
+      }
+    }
+  },
+  "articlesPage": {
+    "metaTitle": {
+      "en": "Guides for restaurants, cafés and growing businesses",
+      "ar": "مقالات للمطاعم والكافيهات والأعمال"
+    },
+    "metaDescription": {
+      "en": "Practical guides on choosing a POS, keeping your café running offline and putting AI agents on WhatsApp — from the Engaz team.",
+      "ar": "مقالات عملية عن اختيار نظام كاشير، وتشغيل المطعم دون إنترنت، ووكلاء الذكاء الاصطناعي على واتساب، من فريق إنجاز."
+    },
+    "eyebrow": {
+      "en": "Guides",
+      "ar": "مقالات"
+    },
+    "heading": {
+      "en": "Guides before you buy software",
+      "ar": "مقالات قبل أن تشتري برنامجًا"
+    },
+    "body": {
+      "en": "Plain answers to the questions restaurant, café and business owners ask us most.",
+      "ar": "إجابات واضحة عن الأسئلة التي يسألها أصحاب المطاعم والكافيهات والأعمال أكثر من غيرها."
+    }
   }
 }

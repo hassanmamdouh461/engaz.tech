@@ -17,10 +17,19 @@ const pages = [
   { href: home, label: content.nav.links[0].label[locale] },
   { href: `${home}#services`, label: ui.nav.services[locale] },
   { href: pathFor(locale, "pos"), label: ui.nav.pos[locale] },
+  {
+    href: pathFor(locale, "pos/restaurants"),
+    label: content.posVenues.restaurants.metaTitle[locale],
+  },
+  {
+    href: pathFor(locale, "pos/cafes"),
+    label: content.posVenues.cafes.metaTitle[locale],
+  },
   { href: pathFor(locale, "ai-agents"), label: ui.nav.aiAgents[locale] },
   { href: pathFor(locale, "websites"), label: ui.nav.websites[locale] },
   { href: pathFor(locale, "mobile-apps"), label: ui.nav.mobileApps[locale] },
   { href: `${home}#work`, label: ui.nav.work[locale] },
+  { href: pathFor(locale, "articles"), label: ui.nav.articles[locale] },
   { href: pathFor(locale, "contact"), label: ui.nav.contact[locale] },
 ];
 

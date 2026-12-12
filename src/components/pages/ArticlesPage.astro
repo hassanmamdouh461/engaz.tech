@@ -1,0 +1,42 @@
+---
+import ArticleList from "@/components/ArticleList.astro";
+import Breadcrumbs from "@/components/Breadcrumbs.astro";
+import ClosingCta from "@/components/ClosingCta.astro";
+import Base from "@/layouts/Base.astro";
+import { articles, content } from "@/lib/content";
+import type { Locale } from "@/lib/types";
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const { articlesPage, ui, brand } = content;
+const t = (value: Record<Locale, string>) => value[locale];
+---
+
+<Base
+  locale={locale}
+  page="articles"
+  title={`${t(articlesPage.metaTitle)} | ${t(brand.name)}`}
+  description={t(articlesPage.metaDescription)}
+>
+  <section>
+    <div class="frame flex flex-col gap-7 px-4 pt-14 pb-16 sm:px-6 lg:pt-20 lg:pb-20">
+      <Breadcrumbs
+        locale={locale}
+        items={[{ label: t(ui.nav.articles), page: "articles" }]}
+      />
+      <h1 class="h1 max-w-4xl">{t(articlesPage.heading)}</h1>
+      <p class="lead">{t(articlesPage.body)}</p>
+    </div>
+  </section>
+
+  <section class="rule">
+    <div class="frame px-4 py-16 sm:px-6 lg:py-24">
+      <ArticleList locale={locale} items={articles} />
+    </div>
+  </section>
+
+  <ClosingCta locale={locale} whatsappMessage={ui.whatsappMessage} />
+</Base>

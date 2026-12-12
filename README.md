@@ -46,6 +46,7 @@ src/components/                  Header, Footer, MobileCta, ThemeToggle, Section
 src/layouts/Base.astro           <html lang/dir>, meta/OG/hreflang, font preloads, JSON-LD
 src/styles/global.css            tokens, component classes, Arabic rules, motion
 src/data/content.json            every user-visible string, as { en, ar } pairs
+src/data/articles.json           the guides under /articles/; add an entry, then run `npm run og`
 src/lib/types.ts                 the schema content.json must satisfy
 src/lib/routes.ts                page list, per-locale URLs, WhatsApp links
 src/lib/seo.ts                   titles, keywords, canonical/hreflang helpers, JSON-LD

@@ -1,31 +1,37 @@
-import { content } from "./content";
+import { articles, content } from "./content";
 import { LOCALE_PATH, SITE_URL } from "./seo";
 import type { Locale, Localized } from "./types";
 
-export type Page = "home" | "pos" | "ai-agents" | "websites" | "mobile-apps" | "contact";
+/** A page id is its path below the locale root ("home" is the root itself). */
+export type Page =
+  | "home"
+  | "pos"
+  | "pos/restaurants"
+  | "pos/cafes"
+  | "ai-agents"
+  | "websites"
+  | "mobile-apps"
+  | "contact"
+  | "articles"
+  | `articles/${string}`;
 
 /** Every page exists in both locales; the sitemap and language switch walk this list. */
 export const PAGES: Page[] = [
   "home",
   "pos",
+  "pos/restaurants",
+  "pos/cafes",
   "ai-agents",
   "websites",
   "mobile-apps",
   "contact",
+  "articles",
+  ...articles.map((article): Page => `articles/${article.slug}`),
 ];
-
-const SEGMENT: Record<Page, string> = {
-  home: "",
-  pos: "pos/",
-  "ai-agents": "ai-agents/",
-  websites: "websites/",
-  "mobile-apps": "mobile-apps/",
-  contact: "contact/",
-};
 
 /** Site-relative URL of a page in a locale, always with the trailing slash. */
 export function pathFor(locale: Locale, page: Page): string {
-  return `${LOCALE_PATH[locale]}${SEGMENT[page]}`;
+  return `${LOCALE_PATH[locale]}${page === "home" ? "" : `${page}/`}`;
 }
 
 export function absoluteUrl(locale: Locale, page: Page): string {

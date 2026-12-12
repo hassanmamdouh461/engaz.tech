@@ -26,8 +26,8 @@ export const TITLE: Record<Locale, string> = {
 };
 
 export const DESCRIPTION: Record<Locale, string> = {
-  en: "Engaz is a software house building restaurant and café POS systems, AI agents and automation, websites, mobile apps, and custom software — delivered fast and supported after launch.",
-  ar: "إنجاز شركة برمجيات تبني أنظمة كاشير للمطاعم والكافيهات، ووكلاء ذكاء اصطناعي وأتمتة، ومواقع إلكترونية، وتطبيقات جوال، وبرمجيات مخصصة — تسليم سريع ودعم بعد الإطلاق.",
+  en: "Engaz builds restaurant & café POS systems, AI agents, websites and mobile apps in Arabic and English — delivered fast and supported after launch.",
+  ar: "إنجاز شركة برمجيات في مصر: نظام كاشير للمطاعم والكافيهات، ووكلاء ذكاء اصطناعي، ومواقع وتطبيقات جوال بالعربية والإنجليزية، مع دعم بعد الإطلاق.",
 };
 
 export function canonicalFor(locale: Locale): string {

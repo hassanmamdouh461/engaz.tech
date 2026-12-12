@@ -23,6 +23,7 @@ const run = promisify(execFile);
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const content = JSON.parse(readFileSync(join(root, "src/data/content.json"), "utf8"));
+const articles = JSON.parse(readFileSync(join(root, "src/data/articles.json"), "utf8"));
 const outDir = join(root, "public/og");
 mkdirSync(outDir, { recursive: true });
 
@@ -47,7 +48,8 @@ const FONTS = {
     "@fontsource/ibm-plex-sans-arabic/files/ibm-plex-sans-arabic-arabic-600-normal.woff2",
 };
 
-const { hero, posPage, servicePages, contact, brand, ui } = content;
+const { hero, posPage, posVenues, servicePages, contact, brand, ui, articlesPage } =
+  content;
 // The number a card's viewer can message straight from the shared image.
 const whatsapp = contact.channels.find((c) => c.id === "whatsapp")?.value ?? "";
 const esc = (s) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;");
@@ -60,6 +62,14 @@ const PAGES = {
     accent: hero.headlineAccent[l],
   }),
   pos: (l) => ({ label: ui.nav.pos[l], lead: posPage.heading[l] }),
+  "pos/restaurants": (l) => ({
+    label: posVenues.restaurants.metaTitle[l],
+    lead: posVenues.restaurants.heading[l],
+  }),
+  "pos/cafes": (l) => ({
+    label: posVenues.cafes.metaTitle[l],
+    lead: posVenues.cafes.heading[l],
+  }),
   "ai-agents": (l) => ({
     label: ui.nav.aiAgents[l],
     lead: servicePages.aiAgents.heading[l],
@@ -73,6 +83,13 @@ const PAGES = {
     lead: servicePages.mobileApps.heading[l],
   }),
   contact: (l) => ({ label: ui.nav.contact[l], lead: contact.heading[l] }),
+  articles: (l) => ({ label: ui.nav.articles[l], lead: articlesPage.heading[l] }),
+  ...Object.fromEntries(
+    articles.map((article) => [
+      `articles/${article.slug}`,
+      (l) => ({ label: ui.nav.articles[l], lead: article.title[l] }),
+    ]),
+  ),
 };
 
 const MARK = `<svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 9 L4 16 L9 23"/><path d="M23 9 L28 16 L23 23"/><path d="M12.5 16.5 L15.5 19.5 L20 12"/></svg>`;
@@ -127,7 +144,8 @@ const server = createServer((req, res) => {
     res.writeHead(200, { "Content-Type": "font/woff2" });
     return res.end(readFileSync(join(root, "node_modules", file)));
   }
-  const [, locale, page] = url.pathname.split("/");
+  const [, locale, ...rest] = url.pathname.split("/");
+  const page = decodeURIComponent(rest.join("/"));
   if (!PAGES[page] || !["en", "ar"].includes(locale)) return res.writeHead(404).end();
   res.writeHead(200, { "Content-Type": "text/html; charset=utf-8" });
   res.end(card(locale, page));
@@ -139,7 +157,8 @@ const { port } = server.address();
 try {
   for (const locale of ["en", "ar"]) {
     for (const page of Object.keys(PAGES)) {
-      const out = join(outDir, `${locale}-${page}.png`);
+      // Page ids can contain a slash ("pos/cafes"); file names use a dash.
+      const out = join(outDir, `${locale}-${page.replaceAll("/", "-")}.png`);
       await run(browser, [
         "--headless=new",
         "--disable-gpu",

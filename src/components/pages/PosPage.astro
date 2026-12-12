@@ -1,13 +1,16 @@
 ---
+import ArrowUpRight from "@lucide/astro/icons/arrow-up-right";
 import MessageCircle from "@lucide/astro/icons/message-circle";
+import ArticleList from "@/components/ArticleList.astro";
+import Breadcrumbs from "@/components/Breadcrumbs.astro";
 import ClosingCta from "@/components/ClosingCta.astro";
 import Faq from "@/components/Faq.astro";
 import OrderFlow from "@/components/OrderFlow.astro";
 import ProcessSteps from "@/components/ProcessSteps.astro";
 import SectionHeader from "@/components/SectionHeader.astro";
 import Base from "@/layouts/Base.astro";
-import { content } from "@/lib/content";
-import { pathFor, whatsappHref } from "@/lib/routes";
+import { articles, content } from "@/lib/content";
+import { type Page, pathFor, whatsappHref } from "@/lib/routes";
 import type { Locale } from "@/lib/types";
 
 interface Props {
@@ -18,6 +21,7 @@ const { locale } = Astro.props;
 const { posPage, work, ecosystem, ui, brand } = content;
 const t = (value: Record<Locale, string>) => value[locale];
 const system = work.featured[0];
+const guides = articles.filter((article) => article.related === "pos");
 ---
 
 <Base
@@ -29,15 +33,7 @@ const system = work.featured[0];
 >
   <section>
     <div class="frame flex flex-col gap-7 px-4 pt-14 pb-16 sm:px-6 lg:pt-20 lg:pb-20">
-      <nav aria-label={t(ui.breadcrumb)} class="eyebrow">
-        <a href={pathFor(locale, "home")} class="hover:text-ink">
-          {t(brand.name)}
-        </a>
-        <span aria-hidden="true">/</span>
-        <span aria-current="page" class="text-ink">
-          {t(ui.nav.pos)}
-        </span>
-      </nav>
+      <Breadcrumbs locale={locale} items={[{ label: t(ui.nav.pos), page: "pos" }]} />
       <h1 class="h1 max-w-4xl">{t(posPage.heading)}</h1>
       <p class="lead">{t(system.description)}</p>
       <div class="flex flex-col gap-3 sm:flex-row">
@@ -96,6 +92,42 @@ const system = work.featured[0];
     </div>
   </section>
 
+  <section class="rule">
+    <div class="frame px-4 py-16 sm:px-6 lg:py-24">
+      <SectionHeader
+        index="02"
+        eyebrow={t(posPage.venuesEyebrow)}
+        heading={t(posPage.venuesHeading)}
+      />
+      <ul class="mt-12 grid gap-px border-2 border-ink bg-ink md:grid-cols-3">
+        {posPage.venues.map((venue) => (
+          <li class="reveal flex bg-paper">
+            {venue.page ? (
+              <a
+                href={pathFor(locale, venue.page as Page)}
+                class="group flex flex-1 flex-col gap-2 p-6 transition-colors hover:bg-accent hover:text-accent-ink"
+              >
+                <h3 class="h3">{t(venue.title)}</h3>
+                <p class="text-sm text-ink/70 group-hover:text-accent-ink/80">
+                  {t(venue.body)}
+                </p>
+                <span class="mt-auto inline-flex items-center gap-1.5 pt-2 text-sm font-semibold">
+                  {t(ui.learnMore)}
+                  <ArrowUpRight class="size-4 rtl:-scale-x-100" aria-hidden="true" />
+                </span>
+              </a>
+            ) : (
+              <div class="flex flex-1 flex-col gap-2 p-6">
+                <h3 class="h3">{t(venue.title)}</h3>
+                <p class="text-sm text-ink/70">{t(venue.body)}</p>
+              </div>
+            )}
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+
   <section class="bg-ink text-paper">
     <div class="frame border-paper/15 px-4 py-16 sm:px-6 lg:py-24">
       <h2 class="h2">{t(posPage.flowHeading)}</h2>
@@ -108,7 +140,7 @@ const system = work.featured[0];
   <section class="rule">
     <div class="frame px-4 py-16 sm:px-6 lg:py-24">
       <SectionHeader
-        index="02"
+        index="03"
         eyebrow={t(ecosystem.eyebrow)}
         heading={t(ecosystem.heading)}
         body={t(ecosystem.body)}
@@ -119,7 +151,20 @@ const system = work.featured[0];
     </div>
   </section>
 
-  <Faq locale={locale} index="03" items={content.faq.pos} />
+  <section class="rule">
+    <div class="frame px-4 py-16 sm:px-6 lg:py-24">
+      <SectionHeader
+        index="04"
+        eyebrow={t(ui.nav.articles)}
+        heading={t(posPage.guidesHeading)}
+      />
+      <div class="mt-12">
+        <ArticleList locale={locale} items={guides} />
+      </div>
+    </div>
+  </section>
+
+  <Faq locale={locale} index="05" items={content.faq.pos} />
 
   <ClosingCta
     locale={locale}

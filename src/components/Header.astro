@@ -30,11 +30,12 @@ const links = [
     label: ui.nav.mobileApps[locale],
   },
   { id: "work", href: `${home}#work`, label: ui.nav.work[locale] },
-  { id: "process", href: `${home}#process`, label: ui.nav.process[locale] },
+  { id: "articles", href: pathFor(locale, "articles"), label: ui.nav.articles[locale] },
   { id: "contact", href: pathFor(locale, "contact"), label: ui.nav.contact[locale] },
 ];
 
-const current = (id: string) => id === page;
+// Sub-pages (the venue POS pages, single guides) keep their section highlighted.
+const current = (id: string) => id === page || page.startsWith(`${id}/`);
 
 const locales: { locale: Locale; label: string; title: string }[] = [
   { locale: "en", label: "EN", title: "English" },

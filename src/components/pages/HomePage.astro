@@ -2,6 +2,7 @@
 import ArrowUpRight from "@lucide/astro/icons/arrow-up-right";
 import Check from "@lucide/astro/icons/check";
 import MessageCircle from "@lucide/astro/icons/message-circle";
+import ArticleList from "@/components/ArticleList.astro";
 import ClosingCta from "@/components/ClosingCta.astro";
 import Faq from "@/components/Faq.astro";
 import MarkedText from "@/components/MarkedText.astro";
@@ -9,7 +10,7 @@ import OrderFlow from "@/components/OrderFlow.astro";
 import ProcessSteps from "@/components/ProcessSteps.astro";
 import SectionHeader from "@/components/SectionHeader.astro";
 import Base from "@/layouts/Base.astro";
-import { content } from "@/lib/content";
+import { articles, content } from "@/lib/content";
 import { resolveIcon } from "@/lib/icons";
 import { type Page, pathFor, whatsappHref } from "@/lib/routes";
 import { TITLE, DESCRIPTION } from "@/lib/seo";
@@ -315,7 +316,25 @@ const heroModules = posPage.modules.slice(0, 7);
     </div>
   </section>
 
-  <Faq locale={locale} index="06" items={content.faq.home} />
+  {/* Guides: crawlable links to the long-form pages from the strongest page. */}
+  <section class="rule">
+    <div class="frame px-4 py-16 sm:px-6 lg:py-24">
+      <SectionHeader
+        index="06"
+        eyebrow={t(content.articlesPage.eyebrow)}
+        heading={t(content.articlesPage.heading)}
+        body={t(content.articlesPage.body)}
+      />
+      <div class="mt-12">
+        <ArticleList locale={locale} items={articles.slice(0, 3)} />
+      </div>
+      <a href={pathFor(locale, "articles")} class="btn-secondary mt-8">
+        {t(ui.allArticles)}
+      </a>
+    </div>
+  </section>
+
+  <Faq locale={locale} index="07" items={content.faq.home} />
 
   <ClosingCta locale={locale} whatsappMessage={ui.whatsappMessage} />
 </Base>

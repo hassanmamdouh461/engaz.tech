@@ -1,0 +1,130 @@
+---
+import ArrowUpRight from "@lucide/astro/icons/arrow-up-right";
+import ArticleList from "@/components/ArticleList.astro";
+import Breadcrumbs from "@/components/Breadcrumbs.astro";
+import ClosingCta from "@/components/ClosingCta.astro";
+import Base from "@/layouts/Base.astro";
+import { readingMinutes } from "@/lib/articles";
+import { articles, content } from "@/lib/content";
+import { type Page, absoluteUrl, pathFor } from "@/lib/routes";
+import { HREFLANG, SITE_URL } from "@/lib/seo";
+import type { Article, Locale } from "@/lib/types";
+
+interface Props {
+  locale: Locale;
+  article: Article;
+}
+
+const { locale, article } = Astro.props;
+const { ui, brand, posPage, servicePages } = content;
+const t = (value: Record<Locale, string>) => value[locale];
+const page: Page = `articles/${article.slug}`;
+const related = article.related as Page;
+const relatedLabel =
+  related === "ai-agents" ? t(servicePages.aiAgents.metaTitle) : t(posPage.metaTitle);
+const others = articles.filter((other) => other.slug !== article.slug);
+const date = new Date(`${article.published}T00:00:00Z`);
+
+const schema = {
+  "@context": "https://schema.org",
+  "@type": "Article",
+  headline: t(article.title),
+  description: t(article.description),
+  datePublished: article.published,
+  dateModified: article.published,
+  inLanguage: HREFLANG[locale],
+  mainEntityOfPage: absoluteUrl(locale, page),
+  image: `${SITE_URL}/og/${locale}-${page.replaceAll("/", "-")}.png`,
+  author: {
+    "@id": `${SITE_URL}/#organization`,
+    "@type": "Organization",
+    name: t(brand.name),
+  },
+  publisher: {
+    "@id": `${SITE_URL}/#organization`,
+    "@type": "Organization",
+    name: t(brand.name),
+  },
+};
+---
+
+<Base
+  locale={locale}
+  page={page}
+  title={`${t(article.title)} | ${t(brand.name)}`}
+  description={t(article.description)}
+  ogType="article"
+>
+  <script
+    slot="head"
+    type="application/ld+json"
+    set:html={JSON.stringify(schema).replace(/</g, "\u003c")}
+  />
+  <article>
+    <header class="frame flex flex-col gap-7 px-4 pt-14 pb-12 sm:px-6 lg:pt-20">
+      <Breadcrumbs
+        locale={locale}
+        items={[
+          { label: t(ui.nav.articles), page: "articles" },
+          { label: t(article.title), page },
+        ]}
+      />
+      <h1 class="h1 max-w-4xl">{t(article.title)}</h1>
+      <p class="font-mono text-xs text-ink/60">
+        <time datetime={article.published}>
+          {date.toLocaleDateString(locale === "ar" ? "ar-EG" : "en-GB", {
+            year: "numeric",
+            month: "long",
+            day: "numeric",
+            timeZone: "UTC",
+          })}
+        </time>
+        <span aria-hidden="true"> · </span>
+        {t(ui.minutesRead).replace("{n}", String(readingMinutes(article, locale)))}
+      </p>
+      <p class="lead">{t(article.intro)}</p>
+    </header>
+
+    <div class="rule">
+      <div class="frame px-4 py-12 sm:px-6 lg:py-16">
+        <div class="flex max-w-3xl flex-col gap-10">
+          {article.sections.map((section) => (
+            <section class="flex flex-col gap-4">
+              <h2 class="h3 sm:text-2xl">{t(section.heading)}</h2>
+              {section.list && (
+                <ul class="flex flex-col gap-2 border-s-2 border-accent ps-5">
+                  {section.list[locale].map((entry) => (
+                    <li class="text-base text-ink/80 sm:text-lg">{entry}</li>
+                  ))}
+                </ul>
+              )}
+              {section.paragraphs?.[locale].map((paragraph) => (
+                <p class="text-base leading-relaxed text-ink/80 sm:text-lg">
+                  {paragraph}
+                </p>
+              ))}
+            </section>
+          ))}
+
+          <a href={pathFor(locale, related)} class="btn-primary self-start">
+            {relatedLabel}
+            <ArrowUpRight class="size-5 rtl:-scale-x-100" aria-hidden="true" />
+          </a>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  {others.length > 0 && (
+    <section class="rule">
+      <div class="frame px-4 py-16 sm:px-6 lg:py-24">
+        <h2 class="h2">{t(ui.allArticles)}</h2>
+        <div class="mt-10">
+          <ArticleList locale={locale} items={others} />
+        </div>
+      </div>
+    </section>
+  )}
+
+  <ClosingCta locale={locale} whatsappMessage={ui.whatsappMessage} />
+</Base>

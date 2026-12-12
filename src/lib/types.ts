@@ -103,7 +103,44 @@ export interface ServicePage {
   features: TitledItem[];
   /** ids from work.secondary listed under "also part of this". */
   secondaryIds: string[];
+  faq: TitledItem[];
   whatsappMessage: Localized;
+}
+
+export type PosVenueKey = "restaurants" | "cafes";
+
+/** A POS landing page for one kind of venue. */
+export interface PosVenue {
+  metaTitle: Localized;
+  metaDescription: Localized;
+  heading: Localized;
+  intro: Localized;
+  pointsHeading: Localized;
+  points: TitledItem[];
+  faq: TitledItem[];
+  whatsappMessage: Localized;
+}
+
+/** A POS audience card; `page` links it to that audience's landing page. */
+export interface PosVenueCard extends TitledItem {
+  page?: string;
+}
+
+/** A guide under /articles/; lives in src/data/articles.json. */
+export interface Article {
+  slug: string;
+  /** ISO date, YYYY-MM-DD. */
+  published: string;
+  /** The page the guide points readers to at the end. */
+  related: string;
+  title: Localized;
+  description: Localized;
+  intro: Localized;
+  sections: {
+    heading: Localized;
+    paragraphs?: Record<Locale, string[]>;
+    list?: Record<Locale, string[]>;
+  }[];
 }
 
 export interface SiteContent {
@@ -117,7 +154,10 @@ export interface SiteContent {
       | "mobileApps"
       | "work"
       | "process"
-      | "contact",
+      | "contact"
+      | "articles"
+      | "restaurants"
+      | "cafes",
       Localized
     >;
     menu: Localized;
@@ -140,7 +180,19 @@ export interface SiteContent {
     notFoundTitle: Localized;
     notFoundBody: Localized;
     backHome: Localized;
+    readArticle: Localized;
+    /** Uses a {n} placeholder for the minutes. */
+    minutesRead: Localized;
+    allArticles: Localized;
   };
+  articlesPage: {
+    metaTitle: Localized;
+    metaDescription: Localized;
+    eyebrow: Localized;
+    heading: Localized;
+    body: Localized;
+  };
+  posVenues: Record<PosVenueKey, PosVenue>;
   posPage: {
     metaTitle: Localized;
     metaDescription: Localized;
@@ -148,6 +200,10 @@ export interface SiteContent {
     heading: Localized;
     modulesHeading: Localized;
     modules: TitledItem[];
+    venuesEyebrow: Localized;
+    venuesHeading: Localized;
+    venues: PosVenueCard[];
+    guidesHeading: Localized;
     flowHeading: Localized;
     flow: TitledItem[];
     ctaHeading: Localized;

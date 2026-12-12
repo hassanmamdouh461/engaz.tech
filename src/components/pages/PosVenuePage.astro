@@ -1,0 +1,128 @@
+---
+import Check from "@lucide/astro/icons/check";
+import MessageCircle from "@lucide/astro/icons/message-circle";
+import ArticleList from "@/components/ArticleList.astro";
+import Breadcrumbs from "@/components/Breadcrumbs.astro";
+import ClosingCta from "@/components/ClosingCta.astro";
+import Faq from "@/components/Faq.astro";
+import OrderFlow from "@/components/OrderFlow.astro";
+import SectionHeader from "@/components/SectionHeader.astro";
+import Base from "@/layouts/Base.astro";
+import { articles, content } from "@/lib/content";
+import { pathFor, whatsappHref } from "@/lib/routes";
+import type { Locale, PosVenueKey } from "@/lib/types";
+
+interface Props {
+  locale: Locale;
+  venue: PosVenueKey;
+}
+
+const { locale, venue } = Astro.props;
+const { posVenues, posPage, ui, brand } = content;
+const data = posVenues[venue];
+const page = venue === "restaurants" ? "pos/restaurants" : "pos/cafes";
+const t = (value: Record<Locale, string>) => value[locale];
+const guides = articles.filter((article) => article.related === "pos");
+// The other venue page and the full POS page, so each landing page links onward.
+const sibling = venue === "restaurants" ? "cafes" : "restaurants";
+---
+
+<Base
+  locale={locale}
+  page={page}
+  title={`${t(data.metaTitle)} | ${t(brand.name)}`}
+  description={t(data.metaDescription)}
+  whatsappMessage={data.whatsappMessage}
+>
+  <section>
+    <div class="frame flex flex-col gap-7 px-4 pt-14 pb-16 sm:px-6 lg:pt-20 lg:pb-20">
+      <Breadcrumbs
+        locale={locale}
+        items={[
+          { label: t(ui.nav.pos), page: "pos" },
+          { label: t(data.metaTitle), page },
+        ]}
+      />
+      <h1 class="h1 max-w-4xl">{t(data.heading)}</h1>
+      <p class="lead">{t(data.intro)}</p>
+      <div class="flex flex-col gap-3 sm:flex-row">
+        <a
+          href={whatsappHref(data.whatsappMessage, locale)}
+          target="_blank"
+          rel="noopener"
+          class="btn-primary"
+        >
+          <MessageCircle class="size-5" aria-hidden="true" />
+          {t(ui.whatsappCta)}
+        </a>
+        <a href={pathFor(locale, "pos")} class="btn-secondary">
+          {t(ui.posLink)}
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="rule">
+    <div class="frame px-4 py-16 sm:px-6 lg:py-24">
+      <SectionHeader
+        index="01"
+        eyebrow={t(data.metaTitle)}
+        heading={t(data.pointsHeading)}
+      />
+      <ul class="mt-12 grid gap-px border-2 border-ink bg-ink sm:grid-cols-2 lg:grid-cols-3">
+        {data.points.map((point) => (
+          <li class="reveal flex flex-col gap-2 bg-paper p-6">
+            <Check class="size-5" aria-hidden="true" />
+            <h3 class="font-display font-semibold">{t(point.title)}</h3>
+            <p class="text-sm text-ink/70">{t(point.body)}</p>
+          </li>
+        ))}
+      </ul>
+      <p class="mt-8 text-sm text-ink/70">
+        <a
+          href={pathFor(locale, `pos/${sibling}`)}
+          class="font-semibold underline underline-offset-4"
+        >
+          {t(posVenues[sibling].metaTitle)}
+        </a>
+        <span aria-hidden="true"> · </span>
+        <a
+          href={pathFor(locale, "pos")}
+          class="font-semibold underline underline-offset-4"
+        >
+          {t(posPage.metaTitle)}
+        </a>
+      </p>
+    </div>
+  </section>
+
+  <section class="bg-ink text-paper">
+    <div class="frame border-paper/15 px-4 py-16 sm:px-6 lg:py-24">
+      <h2 class="h2">{t(posPage.flowHeading)}</h2>
+      <div class="mt-14">
+        <OrderFlow locale={locale} />
+      </div>
+    </div>
+  </section>
+
+  <section class="rule">
+    <div class="frame px-4 py-16 sm:px-6 lg:py-24">
+      <SectionHeader
+        index="02"
+        eyebrow={t(ui.nav.articles)}
+        heading={t(posPage.guidesHeading)}
+      />
+      <div class="mt-12">
+        <ArticleList locale={locale} items={guides} />
+      </div>
+    </div>
+  </section>
+
+  <Faq locale={locale} index="03" items={data.faq} />
+
+  <ClosingCta
+    locale={locale}
+    heading={t(posPage.ctaHeading)}
+    whatsappMessage={data.whatsappMessage}
+  />
+</Base>

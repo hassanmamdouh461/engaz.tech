@@ -1,0 +1,38 @@
+---
+import ArrowUpRight from "@lucide/astro/icons/arrow-up-right";
+import { content } from "@/lib/content";
+import { pathFor } from "@/lib/routes";
+import { readingMinutes } from "@/lib/articles";
+import type { Article, Locale } from "@/lib/types";
+
+interface Props {
+  locale: Locale;
+  items: Article[];
+}
+
+const { locale, items } = Astro.props;
+const { ui } = content;
+---
+
+<ul class="grid gap-px border-2 border-ink bg-ink md:grid-cols-3">
+  {items.map((article) => (
+    <li class="reveal flex bg-paper">
+      <a
+        href={pathFor(locale, `articles/${article.slug}`)}
+        class="group flex flex-1 flex-col gap-3 p-6 transition-colors hover:bg-accent hover:text-accent-ink"
+      >
+        <span class="font-mono text-xs text-ink/60 group-hover:text-accent-ink/70">
+          {ui.minutesRead[locale].replace("{n}", String(readingMinutes(article, locale)))}
+        </span>
+        <h3 class="h3">{article.title[locale]}</h3>
+        <p class="text-sm text-ink/70 group-hover:text-accent-ink/80">
+          {article.description[locale]}
+        </p>
+        <span class="mt-auto inline-flex items-center gap-1.5 pt-2 text-sm font-semibold">
+          {ui.readArticle[locale]}
+          <ArrowUpRight class="size-4 rtl:-scale-x-100" aria-hidden="true" />
+        </span>
+      </a>
+    </li>
+  ))}
+</ul>

@@ -1,0 +1,347 @@
+[
+  {
+    "slug": "choosing-a-restaurant-pos",
+    "published": "2026-12-12",
+    "related": "pos",
+    "title": {
+      "en": "How to choose a POS for your restaurant or café: 8 questions to ask first",
+      "ar": "كيف تختار نظام كاشير لمطعمك أو الكافيه: 8 أسئلة قبل أن تقرر"
+    },
+    "description": {
+      "en": "8 questions to ask before buying a restaurant or café POS: offline mode, kitchen display, stock, reports, integrations, online orders, Arabic and support.",
+      "ar": "8 أسئلة قبل شراء نظام كاشير لمطعم أو كافيه: العمل دون إنترنت، وشاشة المطبخ، والمخزون، والتقارير، والتكاملات، والطلب أونلاين، والعربية، والدعم."
+    },
+    "intro": {
+      "en": "A POS is not just a screen for printing bills. It is where every order and every pound in your restaurant or café passes through, and a poor choice shows on the first busy night: a stalled queue, orders lost between the floor and the kitchen, and numbers that don't add up at the end of the shift. These eight questions help you compare systems before you pay.",
+      "ar": "نظام الكاشير ليس مجرد شاشة لطباعة الفاتورة. هو المكان الذي يمر منه كل طلب وكل جنيه في مطعمك أو الكافيه، والاختيار الخاطئ يظهر أثره في أول ليلة زحام: طابور واقف، وطلبات ضائعة بين الصالة والمطبخ، وحسابات لا تتطابق في آخر الوردية. هذه ثمانية أسئلة تساعدك على المقارنة بين الأنظمة قبل أن تدفع."
+    },
+    "sections": [
+      {
+        "heading": {
+          "en": "1. Does it keep working when the internet drops?",
+          "ar": "1. هل يستمر في العمل إذا انقطع الإنترنت؟"
+        },
+        "paragraphs": {
+          "en": [
+            "Outages happen, usually at the worst moment. Some cloud systems stop completely when the connection goes, and the cashier is back to pen and paper. Ask plainly: can I take and print orders during an outage, and what happens to that data when the connection returns?"
+          ],
+          "ar": [
+            "انقطاع الإنترنت يحدث، وغالبًا في أسوأ توقيت. بعض الأنظمة السحابية تتوقف تمامًا عندما يسقط الاتصال، فيعود الكاشير إلى الورقة والقلم. اسأل بوضوح: هل أستطيع تسجيل الطلبات وطباعتها أثناء الانقطاع؟ وماذا يحدث لهذه البيانات عندما يعود الاتصال؟"
+          ]
+        }
+      },
+      {
+        "heading": {
+          "en": "2. Does the order reach the kitchen directly?",
+          "ar": "2. هل يصل الطلب إلى المطبخ مباشرة؟"
+        },
+        "paragraphs": {
+          "en": [
+            "Every time an order is carried by hand from the floor to the kitchen is a chance for a mistake. A kitchen display shows the order the moment it is placed, in sequence, so the cooks know what is needed and what is running late — no paper, no shouting."
+          ],
+          "ar": [
+            "كل مرة يُنقل فيها الطلب يدويًا من الصالة إلى المطبخ هي فرصة لخطأ. شاشة المطبخ تعرض الطلب لحظة تسجيله وبالترتيب، فيعرف الطهاة ما المطلوب وما المتأخر، بلا أوراق ولا نداءات."
+          ]
+        }
+      },
+      {
+        "heading": {
+          "en": "3. Does it track stock with every sale?",
+          "ar": "3. هل يتابع المخزون مع كل بيع؟"
+        },
+        "paragraphs": {
+          "en": [
+            "Finding out an item has run out halfway through a shift means an unhappy customer and a cancelled order. A good system updates stock with every order and shows you what is running low before the shift begins."
+          ],
+          "ar": [
+            "أن تكتشف نفاد صنف في منتصف الوردية يعني عميلًا غاضبًا وطلبًا ملغى. النظام الجيد يحدّث المخزون مع كل طلب، ويريك ما يوشك على النفاد قبل أن تبدأ الوردية."
+          ]
+        }
+      },
+      {
+        "heading": {
+          "en": "4. What does the owner see — and who sees what?",
+          "ar": "4. ماذا يرى المالك، ومن يرى ماذا؟"
+        },
+        "paragraphs": {
+          "en": [
+            "As the owner you need a clear report for every shift and a live view of sales without standing in the venue. You also need role-based permissions: what the cashier sees should differ from what a manager or the owner sees."
+          ],
+          "ar": [
+            "تحتاج كمالك إلى تقرير واضح لكل وردية وصورة مباشرة للمبيعات دون أن تقف في المكان. وتحتاج أيضًا إلى صلاحيات حسب الدور: ما يراه الكاشير يختلف عما يراه المدير أو المالك."
+          ]
+        }
+      },
+      {
+        "heading": {
+          "en": "5. Does it connect to what you already use?",
+          "ar": "5. هل يتصل بما تستخدمه فعلًا؟"
+        },
+        "paragraphs": {
+          "en": [
+            "Printers, delivery apps, payment providers and accounting. Anything the system can't connect to means typing the same data twice and more mistakes. Ask for the integrations that cover the tools you use today."
+          ],
+          "ar": [
+            "الطابعات، وتطبيقات التوصيل، ومزوّدو الدفع، والمحاسبة. كل ما لا يتصل به النظام يعني إدخال البيانات نفسها مرتين وأخطاء أكثر. اسأل عن التكاملات التي تغطي الأدوات التي تستخدمها أنت اليوم."
+          ]
+        }
+      },
+      {
+        "heading": {
+          "en": "6. Can you take online orders under your own name?",
+          "ar": "6. هل تستطيع استقبال الطلبات أونلاين باسمك؟"
+        },
+        "paragraphs": {
+          "en": [
+            "Delivery apps are useful, but they take a commission on every order. A branded ordering page that sends orders straight to your kitchen gives you a channel with no commission and a direct relationship with your customer."
+          ],
+          "ar": [
+            "تطبيقات التوصيل مفيدة، لكنها تأخذ عمولة على كل طلب. صفحة طلب باسم مطعمك ترسل الطلب مباشرة إلى المطبخ تمنحك قناة بلا عمولة وعلاقة مباشرة مع عميلك."
+          ]
+        }
+      },
+      {
+        "heading": {
+          "en": "7. Does it work properly in Arabic?",
+          "ar": "7. هل يعمل بالعربية بشكل صحيح؟"
+        },
+        "paragraphs": {
+          "en": [
+            "A clumsy translation or a receipt with broken Arabic letters confuses both your team and your customers. Check that the interface and the receipts work right-to-left in Arabic, and in English if you need it."
+          ],
+          "ar": [
+            "واجهة مترجمة ترجمة ركيكة أو فاتورة تظهر فيها الحروف العربية مقطّعة تربك الفريق والعميل معًا. تأكد أن الواجهة والفواتير تعمل بالعربية من اليمين لليسار، وبالإنجليزية إن احتجت."
+          ]
+        }
+      },
+      {
+        "heading": {
+          "en": "8. Who supports you after go-live?",
+          "ar": "8. من يدعمك بعد التشغيل؟"
+        },
+        "paragraphs": {
+          "en": [
+            "The first week after launch is the hardest. Ask: will you train my team? Who do I call if something stops on a Friday night? Can you add what I need later? Support after launch matters as much as the feature list."
+          ],
+          "ar": [
+            "الأسبوع الأول بعد التشغيل هو الأصعب. اسأل: هل تدرّبون فريقي؟ ومن أكلّم إذا توقف شيء ليلة الجمعة؟ وهل يمكن إضافة ما أحتاجه لاحقًا؟ الدعم بعد الإطلاق لا يقل أهمية عن قائمة المميزات."
+          ]
+        }
+      },
+      {
+        "heading": {
+          "en": "Quick checklist",
+          "ar": "قائمة سريعة"
+        },
+        "list": {
+          "en": [
+            "Keeps working offline",
+            "A kitchen display that gets the order at once",
+            "Stock that updates with every sale",
+            "Shift reports, an owner dashboard and permissions",
+            "Integrations with printers, delivery, payments and accounting",
+            "Commission-free online ordering under your name",
+            "Proper Arabic interface and receipts",
+            "Training and support after go-live"
+          ],
+          "ar": [
+            "يعمل دون إنترنت",
+            "شاشة مطبخ تستلم الطلب فورًا",
+            "مخزون يتحدث مع كل بيع",
+            "تقارير ورديات ولوحة للمالك وصلاحيات",
+            "تكامل مع الطابعات والتوصيل والدفع والمحاسبة",
+            "طلب أونلاين باسمك بلا عمولة",
+            "واجهة وفواتير عربية صحيحة",
+            "تدريب ودعم بعد التشغيل"
+          ]
+        },
+        "paragraphs": {
+          "en": [
+            "The Engaz POS is built around these eight points. If you want to see how it fits your venue, message us and we reply within one business day."
+          ],
+          "ar": [
+            "نظام كاشير إنجاز مبني حول هذه النقاط الثماني. إذا أردت أن ترى كيف يناسب مكانك، راسلنا ونرد خلال يوم عمل واحد."
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "offline-pos",
+    "published": "2026-12-12",
+    "related": "pos",
+    "title": {
+      "en": "A POS that works offline: why it matters and what to ask",
+      "ar": "نظام كاشير يعمل دون إنترنت: لماذا يهمك ذلك وماذا تسأل عنه"
+    },
+    "description": {
+      "en": "What happens to your restaurant when the internet drops and the POS is cloud-only? Why your POS should work offline, and the questions that reveal it before you buy.",
+      "ar": "ماذا يحدث لمطعمك إذا انقطع الإنترنت والكاشير سحابي فقط؟ لماذا يجب أن يعمل نظام الكاشير دون إنترنت، والأسئلة التي تكشف ذلك قبل الشراء."
+    },
+    "intro": {
+      "en": "Cloud systems made life easier for restaurant owners: reports on your phone, updates without a technician, data kept safe outside the shop. But they have one big weakness: if the system needs the internet for every step, a dropped connection means sales stop.",
+      "ar": "الأنظمة السحابية سهّلت حياة أصحاب المطاعم: تقارير من الهاتف، وتحديثات دون فنّي، وبيانات محفوظة خارج المحل. لكن لها نقطة ضعف كبيرة: إذا كان النظام يحتاج الإنترنت في كل خطوة، فانقطاع الاتصال يعني توقف البيع."
+    },
+    "sections": [
+      {
+        "heading": {
+          "en": "What happens when the connection drops?",
+          "ar": "ماذا يحدث عندما ينقطع الاتصال؟"
+        },
+        "paragraphs": {
+          "en": [
+            "With a fully online system the cashier can't record the order, orders don't reach the kitchen, and the queue stops. The team falls back on paper, then everything is typed in again later by hand — which is where orders go missing and the end-of-day numbers stop matching."
+          ],
+          "ar": [
+            "في نظام يعتمد على الإنترنت بالكامل لا يستطيع الكاشير تسجيل الطلب، ولا تصل الطلبات إلى المطبخ، ويقف الطابور. يلجأ الفريق إلى الورق، ثم يُعاد إدخال كل شيء لاحقًا يدويًا، وهنا تضيع طلبات وتختلف الحسابات في آخر اليوم."
+          ]
+        }
+      },
+      {
+        "heading": {
+          "en": "What does “works offline” really mean?",
+          "ar": "ما معنى «يعمل دون إنترنت» فعلًا؟"
+        },
+        "paragraphs": {
+          "en": [
+            "It means the core work in the shop carries on without a connection: taking orders, sending them to the kitchen and printing the bill. When the internet comes back, the data is uploaded and the reports catch up without anyone re-entering anything.",
+            "Some things need a connection by nature, such as some electronic payment methods or orders arriving from the internet. Find out in advance what keeps going and what waits."
+          ],
+          "ar": [
+            "المقصود أن يستمر العمل الأساسي في المحل دون اتصال: تسجيل الطلبات، وإرسالها إلى المطبخ، وطباعة الفاتورة. وعندما يعود الإنترنت تُرفع البيانات وتتحدث التقارير دون أن يعيد أحد إدخال شيء.",
+            "بعض العمليات تحتاج اتصالًا بطبيعتها، مثل بعض وسائل الدفع الإلكتروني أو الطلبات الواردة من الإنترنت. اعرف مسبقًا ما الذي يستمر وما الذي ينتظر."
+          ]
+        }
+      },
+      {
+        "heading": {
+          "en": "Questions that reveal the truth before you buy",
+          "ar": "أسئلة تكشف الحقيقة قبل الشراء"
+        },
+        "list": {
+          "en": [
+            "Can I record a new order while the internet is down?",
+            "Do orders still reach the kitchen screen and the printer during an outage?",
+            "What happens to outage orders when the connection returns — are they uploaded automatically?",
+            "Which operations stop until the internet is back?",
+            "Can you show me by unplugging the internet in front of me?"
+          ],
+          "ar": [
+            "هل أستطيع تسجيل طلب جديد والإنترنت مقطوع؟",
+            "هل تصل الطلبات إلى شاشة المطبخ والطابعة أثناء الانقطاع؟",
+            "ماذا يحدث لطلبات وقت الانقطاع عندما يعود الاتصال؟ هل تُرفع تلقائيًا؟",
+            "ما العمليات التي تتوقف حتى يعود الإنترنت؟",
+            "هل يمكن أن تريني ذلك بفصل الإنترنت أمامي؟"
+          ]
+        },
+        "paragraphs": {
+          "en": [
+            "The last question matters most: ask the vendor to disconnect the internet in front of you and record an order. What you see in two minutes is more honest than any brochure."
+          ],
+          "ar": [
+            "السؤال الأخير هو الأهم: اطلب من مزوّد النظام أن يفصل الإنترنت أمامك ويسجل طلبًا. ما تراه في دقيقتين أصدق من أي كتيّب."
+          ]
+        }
+      },
+      {
+        "heading": {
+          "en": "How the Engaz POS handles outages",
+          "ar": "كيف يتعامل نظام إنجاز مع الانقطاع"
+        },
+        "paragraphs": {
+          "en": [
+            "The Engaz POS is built to keep taking orders when the internet drops, so sales in the shop don't stop because of the connection. Still, we'd rather you see it yourself: message us and we'll show you how it works in your venue's scenario."
+          ],
+          "ar": [
+            "نظام كاشير إنجاز مبني ليستمر في استقبال الطلبات عند انقطاع الإنترنت، فلا يتوقف البيع في المحل بسبب الاتصال. ومع ذلك نفضّل أن تراه بنفسك: راسلنا ونريك كيف يعمل في سيناريو مكانك."
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "ai-agent-on-whatsapp",
+    "published": "2026-12-12",
+    "related": "ai-agents",
+    "title": {
+      "en": "An AI agent for your restaurant on WhatsApp: what it does and where it stops",
+      "ar": "وكيل ذكاء اصطناعي لمطعمك على واتساب: ماذا يفعل وأين حدوده"
+    },
+    "description": {
+      "en": "How an AI agent answers your customers on WhatsApp and Instagram, takes orders and hands off to a person when needed — and what you should not expect from it.",
+      "ar": "كيف يرد وكيل الذكاء الاصطناعي على عملائك على واتساب وإنستجرام، ويستلم الطلبات، ويحوّل المحادثة إلى موظف عند الحاجة، وما الذي لا يجب أن تتوقعه منه."
+    },
+    "intro": {
+      "en": "Customer messages never stop: “Are you open?” “Where's the menu?” “Do you deliver to my area?” Most are the same questions every day, and a late reply means a customer who ordered somewhere else. That is where an AI agent comes in.",
+      "ar": "رسائل العملاء لا تتوقف: «فاتحين؟» «المنيو فين؟» «بتوصّلوا لحد فين؟». أغلبها أسئلة تتكرر كل يوم، والرد المتأخر عليها يعني عميلًا طلب من مكان آخر. هنا يأتي دور وكيل الذكاء الاصطناعي."
+    },
+    "sections": [
+      {
+        "heading": {
+          "en": "What the agent does",
+          "ar": "ماذا يفعل الوكيل؟"
+        },
+        "list": {
+          "en": [
+            "Answers recurring questions — hours, menu, delivery areas — day and night",
+            "Takes the order in the conversation and passes it to your team",
+            "Asks the right questions first, so your team talks to serious customers",
+            "Understands and replies in Arabic and English",
+            "Hands the conversation to a person whenever it needs one"
+          ],
+          "ar": [
+            "يرد على الأسئلة المتكررة مثل المواعيد والمنيو ومناطق التوصيل، ليلًا ونهارًا",
+            "يستلم الطلب داخل المحادثة ويمرّره إلى فريقك",
+            "يطرح الأسئلة المناسبة أولًا، فيتحدث فريقك مع العملاء الجادين",
+            "يفهم ويرد بالعربية والإنجليزية",
+            "يحوّل المحادثة إلى موظف متى احتاجت ذلك"
+          ]
+        }
+      },
+      {
+        "heading": {
+          "en": "Where it stops",
+          "ar": "أين حدوده؟"
+        },
+        "paragraphs": {
+          "en": [
+            "The agent only knows what you give it. If the menu or prices change and you don't update it, it will answer with old information. Nor should it handle an angry complaint or a complicated special request alone — those are moments for a person. A good agent knows when to say “let me pass you to a colleague” instead of making up an answer."
+          ],
+          "ar": [
+            "الوكيل لا يعرف إلا ما تعطيه له. إذا تغيّر المنيو أو الأسعار ولم تحدّثه، سيرد بمعلومة قديمة. ولا يصح أن يتعامل وحده مع شكوى غاضبة أو طلب خاص معقد؛ هذه لحظات يجب أن يتسلمها إنسان. الوكيل الجيد يعرف متى يقول «سأحوّلك إلى زميلي» بدل أن يخترع إجابة."
+          ]
+        }
+      },
+      {
+        "heading": {
+          "en": "How to start without risk",
+          "ar": "كيف تبدأ دون مخاطرة"
+        },
+        "paragraphs": {
+          "en": [
+            "Start with the most frequent questions only, review the conversations in the first weeks, then widen what the agent handles step by step. Always make handing off to a person easy and obvious for the customer.",
+            "And ask one question of any agent you consider: where does the order go after it is taken? An order that someone has to copy by hand into another system loses half the benefit."
+          ],
+          "ar": [
+            "ابدأ بالأسئلة الأكثر تكرارًا فقط، وراجع المحادثات في الأسابيع الأولى، ثم وسّع ما يتولاه الوكيل خطوة بخطوة. واجعل التحويل إلى موظف سهلًا وواضحًا للعميل دائمًا.",
+            "واسأل سؤالًا واحدًا عن أي وكيل تفكر فيه: أين يذهب الطلب بعد استلامه؟ طلب يضطر أحد إلى نسخه يدويًا إلى نظام آخر يفقد نصف الفائدة."
+          ]
+        }
+      },
+      {
+        "heading": {
+          "en": "Talk it through with us",
+          "ar": "ناقشه معنا"
+        },
+        "paragraphs": {
+          "en": [
+            "At Engaz we build AI agents that reply, take orders and hand off when it matters, in Arabic and English. Message us with how your customers reach you today and we'll suggest where an agent helps — and where it doesn't."
+          ],
+          "ar": [
+            "في إنجاز نبني وكلاء ذكاء اصطناعي يردّون ويستلمون الطلبات ويحوّلون إلى فريقك عند الحاجة، بالعربية والإنجليزية. راسلنا بالطريقة التي يصل بها عملاؤك إليك اليوم، ونقترح أين يفيدك الوكيل وأين لا يفيد."
+          ]
+        }
+      }
+    ]
+  }
+]
