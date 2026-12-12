@@ -8,7 +8,14 @@ import BuildIntro from "@/components/BuildIntro.astro";
 import MobileCta from "@/components/MobileCta.astro";
 import { content } from "@/lib/content";
 import { type Page, absoluteUrl } from "@/lib/routes";
-import { HREFLANG, KEYWORDS, OG_LOCALE, SITE_URL, structuredData } from "@/lib/seo";
+import {
+  ANALYTICS_TOKEN,
+  HREFLANG,
+  KEYWORDS,
+  OG_LOCALE,
+  SITE_URL,
+  structuredData,
+} from "@/lib/seo";
 import type { Locale, Localized } from "@/lib/types";
 import "@/styles/global.css";
 
@@ -99,6 +106,15 @@ const themeScript = `(function(){var d=document.documentElement;try{if(localStor
 
     <script is:inline set:html={themeScript} />
     <slot name="head" />
+    {/* Production only, so local previews don't count as visits. */}
+    {import.meta.env.PROD && (
+      <script
+        is:inline
+        defer
+        src="https://static.cloudflareinsights.com/beacon.min.js"
+        data-cf-beacon={JSON.stringify({ token: ANALYTICS_TOKEN })}
+      />
+    )}
     {page === "home" && (
       <script
         type="application/ld+json"

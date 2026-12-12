@@ -3,6 +3,12 @@ import type { Locale } from "./types";
 
 export const SITE_URL = "https://engaz.tech";
 
+/**
+ * Cloudflare Web Analytics site token (public: it ships in every page). Counts real
+ * visitors without cookies; the dashboard is under Web Analytics in Cloudflare.
+ */
+export const ANALYTICS_TOKEN = "38658e8b44d34ec0b226e8cef3b88f17";
+
 export const LOCALE_PATH: Record<Locale, string> = {
   ar: "/",
   en: "/en/",
