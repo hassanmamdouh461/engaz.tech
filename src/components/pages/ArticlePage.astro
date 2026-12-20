@@ -4,10 +4,10 @@ import ArticleList from "@/components/ArticleList.astro";
 import Breadcrumbs from "@/components/Breadcrumbs.astro";
 import ClosingCta from "@/components/ClosingCta.astro";
 import Base from "@/layouts/Base.astro";
-import { readingMinutes } from "@/lib/articles";
+import { readingLabel } from "@/lib/articles";
 import { articles, content } from "@/lib/content";
 import { type Page, absoluteUrl, pathFor } from "@/lib/routes";
-import { HREFLANG, SITE_URL } from "@/lib/seo";
+import { HREFLANG, SITE_URL, pageTitle } from "@/lib/seo";
 import type { Article, Locale } from "@/lib/types";
 
 interface Props {
@@ -51,7 +51,7 @@ const schema = {
 <Base
   locale={locale}
   page={page}
-  title={`${t(article.title)} | ${t(brand.name)}`}
+  title={pageTitle(t(article.title), locale)}
   description={t(article.description)}
   ogType="article"
 >
@@ -80,7 +80,7 @@ const schema = {
           })}
         </time>
         <span aria-hidden="true"> · </span>
-        {t(ui.minutesRead).replace("{n}", String(readingMinutes(article, locale)))}
+        {readingLabel(article, locale)}
       </p>
       <p class="lead">{t(article.intro)}</p>
     </header>

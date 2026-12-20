@@ -8,6 +8,7 @@ import Faq from "@/components/Faq.astro";
 import OrderFlow from "@/components/OrderFlow.astro";
 import SectionHeader from "@/components/SectionHeader.astro";
 import Base from "@/layouts/Base.astro";
+import { pageTitle } from "@/lib/seo";
 import { articles, content } from "@/lib/content";
 import { pathFor, whatsappHref } from "@/lib/routes";
 import type { Locale, PosVenueKey } from "@/lib/types";
@@ -18,7 +19,7 @@ interface Props {
 }
 
 const { locale, venue } = Astro.props;
-const { posVenues, posPage, ui, brand } = content;
+const { posVenues, posPage, ui } = content;
 const data = posVenues[venue];
 const page = venue === "restaurants" ? "pos/restaurants" : "pos/cafes";
 const t = (value: Record<Locale, string>) => value[locale];
@@ -30,7 +31,7 @@ const sibling = venue === "restaurants" ? "cafes" : "restaurants";
 <Base
   locale={locale}
   page={page}
-  title={`${t(data.metaTitle)} | ${t(brand.name)}`}
+  title={pageTitle(t(data.metaTitle), locale)}
   description={t(data.metaDescription)}
   whatsappMessage={data.whatsappMessage}
 >

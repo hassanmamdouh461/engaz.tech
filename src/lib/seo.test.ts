@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { HREFLANG, SITE_URL, canonicalFor, structuredData } from "./seo";
+import { HREFLANG, SITE_URL, canonicalFor, pageTitle, structuredData } from "./seo";
 
 describe("canonicalFor", () => {
   it("points each locale at its own route, with the trailing slash the export serves", () => {
@@ -36,5 +36,17 @@ describe("structuredData", () => {
 
   it("gives the email as a bare address, not a mailto: link", () => {
     expect(organization.email).not.toMatch(/^mailto:/);
+  });
+});
+
+describe("pageTitle", () => {
+  it("adds the brand in title case, not the logo's capitals", () => {
+    expect(pageTitle("AI Agents", "en")).toBe("AI Agents | Engaz");
+    expect(pageTitle("نظام الكاشير", "ar")).toBe("نظام الكاشير | إنجاز");
+  });
+
+  it("doesn't repeat a brand the title already names", () => {
+    expect(pageTitle("Contact Engaz", "en")).toBe("Contact Engaz");
+    expect(pageTitle("تواصل مع إنجاز", "ar")).toBe("تواصل مع إنجاز");
   });
 });

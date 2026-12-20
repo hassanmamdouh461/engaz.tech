@@ -1,6 +1,7 @@
 ---
 import ContactForm from "@/components/ContactForm.astro";
 import Base from "@/layouts/Base.astro";
+import { pageTitle } from "@/lib/seo";
 import { content } from "@/lib/content";
 import { resolveIcon } from "@/lib/icons";
 import type { Locale } from "@/lib/types";
@@ -10,7 +11,7 @@ interface Props {
 }
 
 const { locale } = Astro.props;
-const { contact, contactPage, brand } = content;
+const { contact, contactPage } = content;
 const t = (value: Record<Locale, string>) => value[locale];
 
 // The website channel links back to this site; the page lists ways to reach a person.
@@ -20,7 +21,7 @@ const channels = contact.channels.filter((channel) => channel.id !== "site");
 <Base
   locale={locale}
   page="contact"
-  title={`${t(contactPage.metaTitle)} | ${t(brand.name)}`}
+  title={pageTitle(t(contactPage.metaTitle), locale)}
   description={t(contactPage.metaDescription)}
 >
   <section>

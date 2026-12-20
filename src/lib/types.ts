@@ -181,8 +181,14 @@ export interface SiteContent {
     notFoundBody: Localized;
     backHome: Localized;
     readArticle: Localized;
-    /** Uses a {n} placeholder for the minutes. */
-    minutesRead: Localized;
+    /**
+     * Reading time, one string per plural category (Intl.PluralRules), so Arabic
+     * gets دقيقة / دقيقتين / دقائق right. Uses a {n} placeholder for the minutes.
+     */
+    minutesRead: Record<
+      Locale,
+      Partial<Record<Intl.LDMLPluralRule, string>> & { other: string }
+    >;
     allArticles: Localized;
   };
   articlesPage: {

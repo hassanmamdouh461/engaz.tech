@@ -9,6 +9,7 @@ import OrderFlow from "@/components/OrderFlow.astro";
 import ProcessSteps from "@/components/ProcessSteps.astro";
 import SectionHeader from "@/components/SectionHeader.astro";
 import Base from "@/layouts/Base.astro";
+import { pageTitle } from "@/lib/seo";
 import { articles, content } from "@/lib/content";
 import { type Page, pathFor, whatsappHref } from "@/lib/routes";
 import type { Locale } from "@/lib/types";
@@ -18,7 +19,7 @@ interface Props {
 }
 
 const { locale } = Astro.props;
-const { posPage, work, ecosystem, ui, brand } = content;
+const { posPage, work, ecosystem, ui } = content;
 const t = (value: Record<Locale, string>) => value[locale];
 const system = work.featured[0];
 const guides = articles.filter((article) => article.related === "pos");
@@ -27,7 +28,7 @@ const guides = articles.filter((article) => article.related === "pos");
 <Base
   locale={locale}
   page="pos"
-  title={`${t(posPage.metaTitle)} | ${t(brand.name)}`}
+  title={pageTitle(t(posPage.metaTitle), locale)}
   description={t(posPage.metaDescription)}
   whatsappMessage={posPage.whatsappMessage}
 >

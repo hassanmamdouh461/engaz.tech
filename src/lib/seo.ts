@@ -36,6 +36,17 @@ export const DESCRIPTION: Record<Locale, string> = {
   ar: "إنجاز شركة برمجيات في مصر: نظام كاشير للمطاعم والكافيهات، ووكلاء ذكاء اصطناعي، ومواقع وتطبيقات جوال بالعربية والإنجليزية، مع دعم بعد الإطلاق.",
 };
 
+/** The brand as it reads in a title: "Engaz", not the logo's all-caps "ENGAZ". */
+const TITLE_BRAND: Record<Locale, string> = { en: "Engaz", ar: "إنجاز" };
+
+/** "Page | Engaz", unless the page title already names the brand. */
+export function pageTitle(title: string, locale: Locale): string {
+  const brand = TITLE_BRAND[locale];
+  return title.toLowerCase().includes(brand.toLowerCase())
+    ? title
+    : `${title} | ${brand}`;
+}
+
 export function canonicalFor(locale: Locale): string {
   return `${SITE_URL}${LOCALE_PATH[locale]}`;
 }

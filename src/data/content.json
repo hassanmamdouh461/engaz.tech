@@ -1393,8 +1393,18 @@
       "ar": "اقرأ المقال"
     },
     "minutesRead": {
-      "en": "{n} min read",
-      "ar": "قراءة {n} دقائق"
+      "en": {
+        "one": "1 min read",
+        "other": "{n} min read"
+      },
+      "ar": {
+        "zero": "قراءة أقل من دقيقة",
+        "one": "قراءة دقيقة واحدة",
+        "two": "قراءة دقيقتين",
+        "few": "قراءة {n} دقائق",
+        "many": "قراءة {n} دقيقة",
+        "other": "قراءة {n} دقيقة"
+      }
     },
     "allArticles": {
       "en": "All guides",

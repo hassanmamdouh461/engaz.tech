@@ -3,6 +3,7 @@ import ArticleList from "@/components/ArticleList.astro";
 import Breadcrumbs from "@/components/Breadcrumbs.astro";
 import ClosingCta from "@/components/ClosingCta.astro";
 import Base from "@/layouts/Base.astro";
+import { pageTitle } from "@/lib/seo";
 import { articles, content } from "@/lib/content";
 import type { Locale } from "@/lib/types";
 
@@ -11,14 +12,14 @@ interface Props {
 }
 
 const { locale } = Astro.props;
-const { articlesPage, ui, brand } = content;
+const { articlesPage, ui } = content;
 const t = (value: Record<Locale, string>) => value[locale];
 ---
 
 <Base
   locale={locale}
   page="articles"
-  title={`${t(articlesPage.metaTitle)} | ${t(brand.name)}`}
+  title={pageTitle(t(articlesPage.metaTitle), locale)}
   description={t(articlesPage.metaDescription)}
 >
   <section>

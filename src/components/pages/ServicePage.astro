@@ -7,6 +7,7 @@ import Faq from "@/components/Faq.astro";
 import ProcessSteps from "@/components/ProcessSteps.astro";
 import SectionHeader from "@/components/SectionHeader.astro";
 import Base from "@/layouts/Base.astro";
+import { pageTitle } from "@/lib/seo";
 import { articles, content } from "@/lib/content";
 import { resolveIcon } from "@/lib/icons";
 import { type Page, pathFor, whatsappHref } from "@/lib/routes";
@@ -19,7 +20,7 @@ interface Props {
 }
 
 const { locale, page, serviceKey } = Astro.props;
-const { servicePages, services, work, ui, brand, ecosystem } = content;
+const { servicePages, services, work, ui, ecosystem } = content;
 const data = servicePages[serviceKey];
 const t = (value: Record<Locale, string>) => value[locale];
 
@@ -39,7 +40,7 @@ const number = (offset: number) => String(sectionCount + offset).padStart(2, "0"
 <Base
   locale={locale}
   page={page}
-  title={`${t(data.metaTitle)} | ${t(brand.name)}`}
+  title={pageTitle(t(data.metaTitle), locale)}
   description={t(data.metaDescription)}
   whatsappMessage={data.whatsappMessage}
 >
